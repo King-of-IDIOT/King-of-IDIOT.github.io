@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陳艾唯 | 數位創意名片</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.3/gsap.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-dark" data-lang="zh">
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-mark">AC</span>
+        <div>
+          <p class="brand-label" data-i18n="brandLabel">人</p>
+          <h1 class="brand-title">陳艾唯</h1>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="toggle-btn" id="langToggle" aria-label="切換語言">EN</button>
+        <button class="toggle-btn" id="themeToggle" aria-label="切換主題">☾</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">關於我 / About Me</p>
+          <h2 class="hero-title" data-i18n="heroTitle">人</h2>
+          <p class="hero-description" data-i18n="heroDescription">我有視覺。</p>
+          <div class="hero-actions">
+            <a class="btn primary-btn" href="#contact" data-i18n="heroContact">立即聯絡</a>
+            <a class="btn ghost-btn" href="#about" data-i18n="heroLearn">更多關於我</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="portrait-frame"></div>
+            <div class="hero-info">
+              <h3 data-i18n="heroName">陳艾唯</h3>
+              <p data-i18n="heroRole">人</p>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <span class="stat-number">8</span>
+              <p data-i18n="heroStat1">人</p>
+            </div>
+            <div>
+              <span class="stat-number">24</span>
+              <p data-i18n="heroStat2">人</p>
+            </div>
+            <div>
+              <span class="stat-number">12</span>
+              <p data-i18n="heroStat3">人</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="section-head">
+          <p class="section-label" data-i18n="aboutLabel">關於我</p>
+          <h2 data-i18n="aboutTitle">我是人</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-i18n="aboutParagraph">人類一隻</p>
+            <div class="about-highlights">
+              <article>
+                <h3 data-i18n="aboutHighlight1Title">人</h3>
+                <p data-i18n="aboutHighlight1Text">為人</p>
+              </article>
+              <article>
+                <h3 data-i18n="aboutHighlight2Title">人</h3>
+                <p data-i18n="aboutHighlight2Text">為人</p>
+              </article>
+            </div>
+          </div>
+          <div class="about-visual">
+            <div class="about-card glass-card">
+              <div class="about-card-header">
+                <span data-i18n="aboutCardTitle">人</span>
+                <span class="chip">2026</span>
+              </div>
+              <ul>
+                <li data-i18n="aboutCardItem1">人</li>
+                <li data-i18n="aboutCardItem2">人</li>
+                <li data-i18n="aboutCardItem3">人</li>
+              </ul>
+            </div>
+            <div class="about-image" aria-label="虛擬人物影像"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section" id="projects">
+        <div class="section-head">
+          <p class="section-label" data-i18n="projectsLabel">作品 & 成果</p>
+          <h2 data-i18n="projectsTitle">無</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3 data-i18n="project1Title">人</h3>
+            <p data-i18n="project1Text">人</p>
+          </article>
+          <article class="feature-card">
+            <h3 data-i18n="project2Title">人</h3>
+            <p data-i18n="project2Text">人</p>
+          </article>
+          <article class="feature-card">
+            <h3 data-i18n="project3Title">人</h3>
+            <p data-i18n="project3Text">人</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-head">
+          <p class="section-label" data-i18n="contactLabel">聯絡我</p>
+          <h2 data-i18n="contactTitle">打招呼</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card glass-card">
+            <h3 data-i18n="contactCardTitle">聯絡資訊</h3>
+            <p><strong data-i18n="contactLocationLabel">所在位置：</strong>地球</p>
+          </div>
+          <div class="social-panel">
+            <div class="social-card">
+              <h3 data-i18n="socialTitle">社群連結</h3>
+              <div class="social-list">
+                <a href="#" aria-label="Instagram">Instagram</a>
+              </div>
+            </div>
+            <div class="open-card glass-card">
+              <p data-i18n="openText">目前是人</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footerText">© 2026 Avery Chen. All rights reserved. 虛擬個人作品展示。</p>
+    </footer>
+  </div>
+</body>
+</html>
